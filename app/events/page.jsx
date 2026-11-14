@@ -231,7 +231,7 @@ return (
             className="w-full py-3 rounded-xl font-semibold bg-gradient-to-r from-teal-500 to-red-500 text-red shadow-lg hover:shadow-teal-500/30 transition"
          
           >
-            Join now
+            Event Closed
           </motion.button>
         </div>
       </motion.div>
