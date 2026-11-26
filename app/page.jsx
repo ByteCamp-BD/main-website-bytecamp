@@ -569,10 +569,10 @@ const [showAlert, setShowAlert] = useState(false);
         img: "course1.png",
       },
       {
-        title: "C++ For DSA",
-        desc: " এখানে C++ এর STL এবং Data Structures and Algorithms (DSA) খুঁটিনাটি কিছু জিনিস শিখুন ।",
-        link: "/maincourse-details",
-        img: "ByteCamp logo.jpg",
+        title: "English Speaking",
+        desc: " এখানে English speaking খুঁটিনাটি কিছু জিনিস শিখুন ।",
+        link: "/english-speaking",
+        img: "team.png",
       },
       {
         title: "Arabic নাহু ও সরফ বেসিক কোর্স ",
